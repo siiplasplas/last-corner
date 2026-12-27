@@ -1,1 +1,13 @@
-{"patch":13,"game":"1554e0c1","files":[],"bytes":0,"iv":"","sum":""}
+{
+ "patch": 14,
+ "game": "1554e0c1",
+ "files": [
+  "https://raw.githubusercontent.com/siiplasplas/last-corner/38e8f5e0f5cc1f9c5730ea1f5e961799680a5ea5/yama-14.00",
+  "https://raw.githubusercontent.com/siiplasplas/last-corner/38e8f5e0f5cc1f9c5730ea1f5e961799680a5ea5/yama-14.01",
+  "https://raw.githubusercontent.com/siiplasplas/last-corner/38e8f5e0f5cc1f9c5730ea1f5e961799680a5ea5/yama-14.02",
+  "https://raw.githubusercontent.com/siiplasplas/last-corner/38e8f5e0f5cc1f9c5730ea1f5e961799680a5ea5/yama-14.03"
+ ],
+ "bytes": 160744020,
+ "iv": "d5952e66c3d10c7a0c43d09afc005374",
+ "sum": "3e0d409d983bd7ff5f818a35528b70576f37d1318d7fec5e262850a132c491f9"
+}

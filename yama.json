@@ -44,6 +44,19 @@
    "bytes": 58527856,
    "iv": "630d99995f6f8452198a186971695a91",
    "sum": "17a5c91196fdd18e478d2045d0013e24d21c9b7da6b5c21e3b3bd6c8d3460f39"
+  },
+  {
+   "patch": 19,
+   "on": 18,
+   "of": "4d120412bbe8",
+   "to": "a05fe28886b6",
+   "files": [
+    "https://raw.githubusercontent.com/siiplasplas/last-corner/8d5f2deeb2d270070cd086799912195d5d088a2f/yama-18-19.00",
+    "https://raw.githubusercontent.com/siiplasplas/last-corner/8d5f2deeb2d270070cd086799912195d5d088a2f/yama-18-19.01"
+   ],
+   "bytes": 98691604,
+   "iv": "bc5c67a2e733e3643eb462d674cc36a6",
+   "sum": "39eb4272ca90327bbb0f2054fac72db5778e13ba38c74f569a58da03e6d7003f"
   }
  ]
 }

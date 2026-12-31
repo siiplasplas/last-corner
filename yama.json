@@ -1,41 +1,29 @@
 {
- "patch": 35,
+ "patch": 36,
  "game": "1554e0c1",
- "id": "47af430dc19b",
+ "id": "b4245491ce88",
  "files": [
-  "https://raw.githubusercontent.com/siiplasplas/last-corner/1a4a62085f3a2d571cf687ac9ec433aeb84537b8/yama-w35.00",
-  "https://raw.githubusercontent.com/siiplasplas/last-corner/1a4a62085f3a2d571cf687ac9ec433aeb84537b8/yama-w35.01",
-  "https://raw.githubusercontent.com/siiplasplas/last-corner/1a4a62085f3a2d571cf687ac9ec433aeb84537b8/yama-w35.02",
-  "https://raw.githubusercontent.com/siiplasplas/last-corner/1a4a62085f3a2d571cf687ac9ec433aeb84537b8/yama-w35.03",
-  "https://raw.githubusercontent.com/siiplasplas/last-corner/1a4a62085f3a2d571cf687ac9ec433aeb84537b8/yama-w35.04",
-  "https://raw.githubusercontent.com/siiplasplas/last-corner/1a4a62085f3a2d571cf687ac9ec433aeb84537b8/yama-w35.05",
-  "https://raw.githubusercontent.com/siiplasplas/last-corner/1a4a62085f3a2d571cf687ac9ec433aeb84537b8/yama-w35.06",
-  "https://raw.githubusercontent.com/siiplasplas/last-corner/1a4a62085f3a2d571cf687ac9ec433aeb84537b8/yama-w35.07",
-  "https://raw.githubusercontent.com/siiplasplas/last-corner/1a4a62085f3a2d571cf687ac9ec433aeb84537b8/yama-w35.08",
-  "https://raw.githubusercontent.com/siiplasplas/last-corner/1a4a62085f3a2d571cf687ac9ec433aeb84537b8/yama-w35.09",
-  "https://raw.githubusercontent.com/siiplasplas/last-corner/1a4a62085f3a2d571cf687ac9ec433aeb84537b8/yama-w35.10",
-  "https://raw.githubusercontent.com/siiplasplas/last-corner/1a4a62085f3a2d571cf687ac9ec433aeb84537b8/yama-w35.11",
-  "https://raw.githubusercontent.com/siiplasplas/last-corner/1a4a62085f3a2d571cf687ac9ec433aeb84537b8/yama-w35.12",
-  "https://raw.githubusercontent.com/siiplasplas/last-corner/1a4a62085f3a2d571cf687ac9ec433aeb84537b8/yama-w35.13",
-  "https://raw.githubusercontent.com/siiplasplas/last-corner/1a4a62085f3a2d571cf687ac9ec433aeb84537b8/yama-w35.14",
-  "https://raw.githubusercontent.com/siiplasplas/last-corner/1a4a62085f3a2d571cf687ac9ec433aeb84537b8/yama-w35.15"
+  "https://raw.githubusercontent.com/siiplasplas/last-corner/0ddc637a058d1d35600536cb93578b4c3ba1ef3d/yama-w36.00",
+  "https://raw.githubusercontent.com/siiplasplas/last-corner/0ddc637a058d1d35600536cb93578b4c3ba1ef3d/yama-w36.01",
+  "https://raw.githubusercontent.com/siiplasplas/last-corner/0ddc637a058d1d35600536cb93578b4c3ba1ef3d/yama-w36.02",
+  "https://raw.githubusercontent.com/siiplasplas/last-corner/0ddc637a058d1d35600536cb93578b4c3ba1ef3d/yama-w36.03",
+  "https://raw.githubusercontent.com/siiplasplas/last-corner/0ddc637a058d1d35600536cb93578b4c3ba1ef3d/yama-w36.04",
+  "https://raw.githubusercontent.com/siiplasplas/last-corner/0ddc637a058d1d35600536cb93578b4c3ba1ef3d/yama-w36.05",
+  "https://raw.githubusercontent.com/siiplasplas/last-corner/0ddc637a058d1d35600536cb93578b4c3ba1ef3d/yama-w36.06",
+  "https://raw.githubusercontent.com/siiplasplas/last-corner/0ddc637a058d1d35600536cb93578b4c3ba1ef3d/yama-w36.07",
+  "https://raw.githubusercontent.com/siiplasplas/last-corner/0ddc637a058d1d35600536cb93578b4c3ba1ef3d/yama-w36.08",
+  "https://raw.githubusercontent.com/siiplasplas/last-corner/0ddc637a058d1d35600536cb93578b4c3ba1ef3d/yama-w36.09",
+  "https://raw.githubusercontent.com/siiplasplas/last-corner/0ddc637a058d1d35600536cb93578b4c3ba1ef3d/yama-w36.10",
+  "https://raw.githubusercontent.com/siiplasplas/last-corner/0ddc637a058d1d35600536cb93578b4c3ba1ef3d/yama-w36.11",
+  "https://raw.githubusercontent.com/siiplasplas/last-corner/0ddc637a058d1d35600536cb93578b4c3ba1ef3d/yama-w36.12",
+  "https://raw.githubusercontent.com/siiplasplas/last-corner/0ddc637a058d1d35600536cb93578b4c3ba1ef3d/yama-w36.13",
+  "https://raw.githubusercontent.com/siiplasplas/last-corner/0ddc637a058d1d35600536cb93578b4c3ba1ef3d/yama-w36.14",
+  "https://raw.githubusercontent.com/siiplasplas/last-corner/0ddc637a058d1d35600536cb93578b4c3ba1ef3d/yama-w36.15"
  ],
- "bytes": 779945736,
- "iv": "5dabed178e1b7d7ba31f1669110ac6a1",
- "sum": "656d961deb372e742061fe7a515f0b80e3bc72a1ac9b023320d13105c20916a0",
+ "bytes": 784427920,
+ "iv": "d7f5c64c603d7d644a35e15243b7c45a",
+ "sum": "99b3930ecabd08e5d8e59c5cdc0b29cd57c2ad58cc4ccfd35c9b6efffaeca24a",
  "links": [
-  {
-   "patch": 23,
-   "on": 22,
-   "of": "1f9b20d91dba",
-   "to": "03ca30f136c2",
-   "files": [
-    "https://raw.githubusercontent.com/siiplasplas/last-corner/581d5c548fe6c3b79dd88b9bf85d909d372fcf49/yama-22-23.00"
-   ],
-   "bytes": 24156396,
-   "iv": "5221d8e8aab0b772c510c007bab25583",
-   "sum": "ad2b03411777ee1a42230531d5587956591a4db3dca31979a596c58601996ba5"
-  },
   {
    "patch": 24,
    "on": 23,
@@ -181,6 +169,18 @@
    "bytes": 28221656,
    "iv": "e75cef42d5f5a376a2e0a8cef7dce242",
    "sum": "8ffb8b2b3be82de385dcd377a60ebdcb15c4a164affc3345119c3727c3c36f75"
+  },
+  {
+   "patch": 36,
+   "on": 35,
+   "of": "47af430dc19b",
+   "to": "b4245491ce88",
+   "files": [
+    "https://raw.githubusercontent.com/siiplasplas/last-corner/1bbafc8863b5195ecea72d451408953101e23e8d/yama-35-36.00"
+   ],
+   "bytes": 30459256,
+   "iv": "236519204ae5e09d07b7ee26ecaa76c5",
+   "sum": "25c51d995e3a5c14d6808e609a86e5db71fe7cf8475fbb14be575a7f5268f33f"
   }
  ]
 }
